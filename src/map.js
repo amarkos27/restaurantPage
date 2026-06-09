@@ -108,7 +108,7 @@ export default function createMap() {
   mapContainer.classList.add('map');
 
   const loader = new Loader({
-    apiKey: 'AIzaSyAoT-2jehAdGYCLVFbaxf3L8zhlDFOOp_k',
+    apiKey: 'AIzaSyCQBmB6wUc5d6CHFGWIOcUvCUeZUs-79a0',
     version: 'weekly',
   });
 
